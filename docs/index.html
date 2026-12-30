@@ -35,7 +35,7 @@ header{position:sticky;top:0;z-index:5;background:var(--paper);box-shadow:0 1px 
  max-width:calc(4 * var(--screen-width) + 3 * var(--gap) + 2 * var(--gutter));
 }
 section{padding-block:var(--row-pad)}
-section+section{border-top:1px solid #d9dce3}
+section+section{padding-top:calc(var(--row-pad) + 1px)}
 .section-title,.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap)}
 .section-title{margin-bottom:var(--label-gap)}
 .section-title h2{display:flex;align-items:center;grid-column:span 2;gap:clamp(5px,1vw,8px);line-height:var(--label-height);font-size:clamp(13px,1.85vw,16px);font-weight:500;color:#363944;white-space:nowrap}

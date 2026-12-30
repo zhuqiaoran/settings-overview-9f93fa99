@@ -41,8 +41,8 @@ section+section{padding-top:clamp(8px,1vw,12px)}
 section:last-of-type{padding-bottom:var(--row-pad)}
 .section-title,.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap)}
 .section-title{margin-bottom:var(--label-gap)}
-.section-title h2{display:flex;align-items:center;grid-column:span 2;gap:clamp(5px,1vw,8px);line-height:var(--label-height);font-size:clamp(13px,1.85vw,16px);font-weight:500;color:#363944;white-space:nowrap}
-.num{font-size:clamp(11px,1.45vw,12px);color:var(--accent);font-weight:500;font-variant-numeric:tabular-nums}
+.section-title h2{display:flex;align-items:center;grid-column:span 2;gap:clamp(5px,1vw,8px);line-height:var(--label-height);font-size:calc(clamp(13px,1.85vw,16px) - 2px);font-weight:500;color:#363944;white-space:nowrap}
+.num{font-size:calc(clamp(11px,1.45vw,12px) - 2px);color:var(--accent);font-weight:500;font-variant-numeric:tabular-nums}
 .gallery{align-items:start}
 .example{position:relative;display:block;width:100%;min-width:0;cursor:zoom-in;text-align:center}
 #intro .frame,#intro .frame img{background:white}
